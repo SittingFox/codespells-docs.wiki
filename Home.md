@@ -1,1 +1,7 @@
-This is the home page for wikis. [[Test]].
+This is the home page for wiki.
+
+Things
+------
+
+* [[OrbSpawner]]
+* [[EarthOrb]]
