@@ -3,7 +3,7 @@ Blockly
 
 CodeSpells makes use of Google's block-based coding language called Blockly. The blocks represent pieces of Javascript.
 
-![Example Blockly spell.](Blockly01.png)
+![Example Blockly spell.](images/Blockly01.png)
 
 
 Control
