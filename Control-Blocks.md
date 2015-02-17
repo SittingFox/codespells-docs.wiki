@@ -51,7 +51,7 @@ It should be noted that other operations will not wait for this to be carried ou
 Repeat Function
 ---------------
 
-![Repeat Function block](images/RepeatCallFunction01.png)
+![Repeat Function block](images/RepeatFunction01.png)
 
 ![Repeat Function block, filled in](images/RepeatFunction02.png)
 
