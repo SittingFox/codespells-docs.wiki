@@ -21,11 +21,11 @@ These blocks manage the flow of control in a spell.
 | [Repeat Function] | Repeat a function with a delay between calls.   |
 | [Destroy Orb]     | Destroys the orb.                               |
 
-[On Create]: Control-Blocks
-[On Activate]: Control-Blocks
-[Call Function]: Control-Blocks
-[Repeat Function]: Control-Blocks
-[Destroy Orb]: Control-Blocks
+[On Create]: Control-Blocks#on-create
+[On Activate]: Control-Blocks#on-activate
+[Call Function]: Control-Blocks#call-function
+[Repeat Function]: Control-Blocks#repeat-function
+[Destroy Orb]: Control-Blocks#destroy-orb
 
 Orb Movement
 ------------
