@@ -82,12 +82,21 @@ These blocks deal with the orb colliding with other objects.
 | [OnHit]                         | What happens when the orb hits something.       |
 | [Is Hit Object Moveable?]       | Can the object hit by the orb move?             |
 
+
 Communication
 -------------
 
 *Main page: [[Communication Blocks]]*
 
 Certain interactions between orbs can be done with these blocks, allowing communication between spells.
+
+|                                 |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [Broadcast Message 20m]         | Send a short-range message to another orb.      |
+| [Broadcast Message 75m]         | Send a mid-range message to another orb.        |
+| [Broadcast Message 20m]         | Send a long-range message to another orb.       |
+| [On Message Received]           | What to do when the orb receives a message.     |
+| [Received message]              | The message from the other orb.                 |
 
 
 Logic
@@ -97,6 +106,21 @@ Logic
 
 Blocks that are used for if conditions and boolean values are of this type.
 
+| If                              |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [If]                            | If conditional block.                           |
+| [If, Else]                      | Conditional block with if and else.             |
+| [If, Else If, Else]             | Conditional block with if, else if, and else.   |
+
+
+| Boolean                         |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [Comparator]                    | Compares two values.                            |
+| [And/Or]                        | Checks multiple conditions.                     |
+| [Not]                           | Not the value.                                  |
+| [True/False]                    | For the values true or false.                   |
+| [Null]                          | The value that means 'nothing'.                 |
+| [Inline If]                     | Conditional block for a simple if and else.     |
 
 Loops
 -----
