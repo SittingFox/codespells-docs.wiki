@@ -13,6 +13,19 @@ Control
 
 These blocks manage the flow of control in a spell.
 
+|                   |                                                 |
+| ----------------- | ----------------------------------------------- |
+| [On Create]       | What happens at the point of the orb's creation.|
+| [On Activate]     | What happens when the activate button is hit.   |
+| [Call Function]   | Call a function with a delay before the call.   |
+| [Repeat Function] | Repeat a function with a delay between calls.   |
+| [Destroy Orb]     | Destroys the orb.                               |
+
+[On Create]: Control-Blocks
+[On Activate]: Control-Blocks
+[Call Function]: Control-Blocks
+[Repeat Function]: Control-Blocks
+[Destroy Orb]: Control-Blocks
 
 Orb Movement
 ------------
