@@ -13,13 +13,13 @@ Control
 
 These blocks manage the flow of control in a spell.
 
-|                   |                                                 |
-| ----------------- | ----------------------------------------------- |
-| [On Create]       | What happens at the point of the orb's creation.|
-| [On Activate]     | What happens when the activate button is hit.   |
-| [Call Function]   | Call a function with a delay before the call.   |
-| [Repeat Function] | Repeat a function with a delay between calls.   |
-| [Destroy Orb]     | Destroys the orb.                               |
+|                   |                                                  |
+| ----------------- | ------------------------------------------------ |
+| [On Create]       | What happens at the point of the orb's creation. |
+| [On Activate]     | What happens when the activate button is hit.    |
+| [Call Function]   | Call a function with a delay before the call.    |
+| [Repeat Function] | Repeat a function with a delay between calls.    |
+| [Destroy Orb]     | Destroys the orb.                                |
 
 [On Create]: Control-Blocks#on-create
 [On Activate]: Control-Blocks#on-activate
@@ -34,6 +34,18 @@ Orb Movement
 
 Movement of the orb is controlled here, from the orb's speed to whether or not the orb should orbit around the player.
 
+|                                 |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [Set Orb Speed]                 | Choose how fast the orb moves.                  |
+| [Orbit Player]                  | Make the orb circle around the player.          |
+| [Orbit Creator]                 | Make the orb circle around the spell caster     |
+| [Break Orbit]                   | Make the orb stop circling around something.    |
+| [Lock Orb to Player Rotation]   | Makes the orb stay in the player's viewpoint.   |
+| [Unlock Orb to Player Rotation] | Frees the orb from the player's viewpoint.      |
+| [Turn Orb]                      | Turns the orb by the given amount.              |
+| [Set Orb Rotation]              | Make the orb face a certain direction.          |
+| [Look At]                       | Make the orb face the player or spell create.   |
+
 
 Orb Properties
 --------------
@@ -41,6 +53,13 @@ Orb Properties
 *Main page: [[Orb Properties Blocks]]*
 
 The blocks here mostly fetch data on the orb.
+
+|                                 |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [Lifetime]                      | The time since the spell started.               |
+| [Orb Distance to Player]        | How far the orb is from the player.             |
+| [Remaining Mana]                | How much mana the orb has left.                 |
+| [Set Orb Color]                 | Change the color of the orb.                    |
 
 
 Orb Powers
@@ -58,6 +77,10 @@ OnHit
 
 These blocks deal with the orb colliding with other objects.
 
+|                                 |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [OnHit]                         | What happens when the orb hits something.       |
+| [Is Hit Object Moveable?]       | Can the object hit by the orb move?             |
 
 Communication
 -------------
