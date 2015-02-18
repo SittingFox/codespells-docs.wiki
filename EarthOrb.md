@@ -32,7 +32,6 @@ Inherited Members
 | [[distance]]                | Single         | ???                                            |
 | [[drawConnectionToOwner]]   | Boolean        | Draw a line from the orb to the owner's staff? |
 | [[connectionToOwnerOffset]] | Vector3        | ???                                            |
-| [[enabled]]                 | Boolean        | ???                                            |
 | [[isOrbitting]]             | Boolean        | Is the orb circling around the player?         |
 | [[lifeTime]]                | Single         | The time since the spell started.              |
 | [[localPositionToOwner]]    | Vector3        | ???                                            |
@@ -112,3 +111,19 @@ Inherited Members
 | [[DepleteLifeMana]]  | Decrease amount of Life Mana.                           |
 | [[DepleteWaterMana]] | Decrease amount of Water Mana.                          |
 | [[Kill]]             | Kills object.                                           |
+
+
+### MonoBehaviour ###
+
+
+### Behaviour ###
+
+| Variable    |         |     |
+| ----------- | ------- | --- |
+| [[enabled]] | Boolean | ??? |
+
+
+### GameObject ###
+
+
+### Object ###
