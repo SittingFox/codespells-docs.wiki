@@ -25,6 +25,47 @@ EarthOrb Members
 Inherited Members
 -----------------
 
+### Script Orb ###
+
+| Variables                       |                                                 |
+| ------------------------------- | ----------------------------------------------- |
+| [[distance]]    | Whether or not to lower sand beneath the orb.   |
+| [[drawConnectionToOwner]]       | The size of the area to lower sand.             |
+| [[connectionToOwnerOffset]]     | Whether or not to raise sand beneath the orb.   |
+| [[enabled]]    | Whether or not to lower sand beneath the orb.   |
+| [[isOrbitting]]    | Whether or not to lower sand beneath the orb.   |
+| [[lifeTime]]    | Whether or not to lower sand beneath the orb.   |
+| [[localPositionToOwner]]    | Whether or not to lower sand beneath the orb.   |
+| [[lockedRelativeRotation]]    | Whether or not to lower sand beneath the orb.   |
+| [[lockedToRotation]]    | Whether or not to lower sand beneath the orb.   |
+| [[lockRelativeToOwner]]    | Whether or not to lower sand beneath the orb.   |
+| [[maxOrbSpeed]]    | Whether or not to lower sand beneath the orb.   |
+| [[orbitCurrentRotation]]    | Whether or not to lower sand beneath the orb.   |
+| [[orbitDistance]]    | Whether or not to lower sand beneath the orb.   |
+| [[orbitOffset]]    | Whether or not to lower sand beneath the orb.   |
+| [[orbitRotationalSpeed]]    | Whether or not to lower sand beneath the orb.   |
+| [[orbitRotationOffest]]    | Whether or not to lower sand beneath the orb.   |
+| [[orbittingObject]]    | Whether or not to lower sand beneath the orb.   |
+| [[owner]]        | The size of the area to raise sand.             |
+| [[shouldDestroy]]    | Whether or not to lower sand beneath the orb.   |
+| [[shooter]]    | Whether or not to lower sand beneath the orb.   |
+
+
+| Functions                       |                                                         |
+| ------------------------------- | ------------------------------------------------------- |
+| [[DepleteMana]]    | Break any attachments the orb has with an object.       |
+| [[disableOrbit]]    | Create an attachment with the orb and another object.   |
+| [[distanceToOwner]]                   | Controls lowering sand beneath the orb.                 |
+| [[distanceToPlayer]]    | Create an attachment with the orb and another object.   |
+| [[lockToPlayerRotation]]                    | Controls raising sand beneath the orb.                  |
+| [[orbitOwner]]    | Create an attachment with the orb and another object.   |
+| [[orbitPlayer]]    | Create an attachment with the orb and another object.   |
+| [[pointAtOwner]]    | Whether or not to lower sand beneath the orb.   |
+| [[pointAtPlayer]]    | Whether or not to lower sand beneath the orb.   |
+| [[pointAwayFromOwner]]    | Create an attachment with the orb and another object.   |
+| [[unlockToPlayerRotation]]    | Whether or not to lower sand beneath the orb.   |
+
+
 ### OrbSpawner ###
 
 | Variable      |         |                                                 |
