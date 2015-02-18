@@ -123,7 +123,7 @@ Inherited Members
 | [[enabled]] | Boolean | Is object enabled? |
 
 
-### GameObject ###
+### Component ###
 
 
 ### Object ###
