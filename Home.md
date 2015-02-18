@@ -1,3 +1,5 @@
+![CodeSpells Wiki](images/Banner.png)
+
 This is the home page for wiki.
 
 Things
