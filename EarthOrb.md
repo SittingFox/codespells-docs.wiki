@@ -118,9 +118,9 @@ Inherited Members
 
 ### Behaviour ###
 
-| Variable    |         |     |
-| ----------- | ------- | --- |
-| [[enabled]] | Boolean | ??? |
+| Variable    |         |                    |
+| ----------- | ------- | ------------------ |
+| [[enabled]] | Boolean | Is object enabled? |
 
 
 ### GameObject ###
