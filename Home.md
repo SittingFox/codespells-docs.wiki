@@ -1,4 +1,4 @@
-![CodeSpells Docs](https://github.com/SittingFox/codespells-docs/wiki/images/Banner.png)
+![CodeSpells Docs](wiki/images/Banner.png)
 
 This is the home page for wiki.
 
