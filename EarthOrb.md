@@ -51,40 +51,41 @@ Inherited Members
 | [[shouldDestroy]]           | Boolean        | Should the orb be destroyed?                   |
 
 
-| Functions                     |                                                         |
-| ----------------------------- | ------------------------------------------------------- |
-| [[CheckOwnerShooter]]         | ???   |
+| Functions                                                                                              |
+| ----------------------------- | ---------------------------------------------------------------------- |
+| [[CheckOwnerShooter]]         | ???                                                                    |
 | [[ClosestPointOnLine]]        | Given a point, returns closest point on line between two other points. |
-| [[DepleteMana]]               | Decrease the amount of mana for multiple types.       |
-| [[destroySelf]]               | Create an attachment with the orb and another object.   |
-| [[disableOrbit]]              | Create an attachment with the orb and another object.   |
-| [[distanceToOwner]]           | Controls lowering sand beneath the orb.                 |
-| [[distanceToPlayer]]          | Create an attachment with the orb and another object.   |
-| [[flattenRotationHorizontal]] | Create an attachment with the orb and another object.   |
-| [[flattenRotationVertical]]   | Create an attachment with the orb and another object.   |
-| [[freezeCells]]               | Create an attachment with the orb and another object.   |
-| [[heatCells]]                 | Create an attachment with the orb and another object.   |
-| [[lockToPlayerRotation]]      | Controls raising sand beneath the orb.                  |
-| [[lockRelativeTo]]            | Create an attachment with the orb and another object.   |
-| [[makeChildOfPlayerLookOrb]]  | Create an attachment with the orb and another object.   |
-| [[OnDestroy]]                 | Create an attachment with the orb and another object.   |
-| [[orbitOwner]]                | Create an attachment with the orb and another object.   |
-| [[orbitPlayer]]               | Create an attachment with the orb and another object.   |
-| [[playerLookPoint]]           | Create an attachment with the orb and another object.   |
-| [[pointAtOwner]]              | Whether or not to lower sand beneath the orb.   |
-| [[pointAtPlayer]]             | Whether or not to lower sand beneath the orb.   |
-| [[pointAwayFromOwner]]        | Create an attachment with the orb and another object.   |
-| [[pointAwayFromPlayer]]       | Create an attachment with the orb and another object.   |
-| [[setVelocity]]               | Create an attachment with the orb and another object.   |
-| [[StartOrb]]                  | Create an attachment with the orb and another object.   |
-| [[turnDown]]                  | Create an attachment with the orb and another object.   |
-| [[turnLeft]]                  | Create an attachment with the orb and another object.   |
-| [[turnToPlayerLookPoint]]     | Create an attachment with the orb and another object.   |
-| [[turnRight]]                 | Create an attachment with the orb and another object.   |
-| [[turnUp]]                    | Create an attachment with the orb and another object.   |
-| [[unlockRelativeTo]]          | Create an attachment with the orb and another object.   |
-| [[unlockToPlayerRotation]]    | Whether or not to lower sand beneath the orb.   |
-| [[UpdateNetworking]]          | Create an attachment with the orb and another object.   |
+| [[DepleteMana]]               | Decrease the amount of mana for multiple types.                        |
+| [[destroySelf]]               | Destroys the orb.                                                      |
+| [[disableOrbit]]              | Make the orb stop circling around something.                           |
+| [[distanceToOwner]]           | How far the orb is from the spell creator.                             |
+| [[distanceToPlayer]]          | How far the orb is from the player.                                    |
+| [[flattenRotationHorizontal]] | Straightens the orb's rotation to point forward.                       |
+| [[flattenRotationVertical]]   | Straightens the orb's rotation to point upward.                        |
+| [[freezeCells]]               | ???                                                                    |
+| [[heatCells]]                 | ???                                                                    |
+| [[lockToPlayerRotation]]      | Makes the orb stay in the player's viewpoint.                          |
+| [[lockRelativeTo]]            | Locks orb's position relative to the object.                           |
+| [[makeChildOfPlayerLookOrb]]  | ???                                                                    |
+| [[OnDestroy]]                 | ???                                                                    |
+| [[orbitOwner]]                | Make the orb circle around the spell creator.                          |
+| [[orbitPlayer]]               | Make the orb circle around the player.                                 |
+| [[playerLookPoint]]           | The point the player is looking at.                                    |
+| [[pointAtOwner]]              | Make the orb face the spell creator.                                   |
+| [[pointAtPlayer]]             | Make the orb face the player.                                          |
+| [[pointAwayFromOwner]]        | Make the orb face away from the spell creator.                         |
+| [[pointAwayFromPlayer]]       | Make the orb face away from the player.                                |
+| [[setVelocity]]               | Choose how fast the orb moves.                                         |
+| [[StartOrb]]                  | ???                                                                    |
+| [[turnDown]]                  | Turns the orb down by the given amount.                                |
+| [[turnLeft]]                  | Turns the orb left by the given amount.                                |
+| [[turnToPlayerLookPoint]]     | Turns the orb to face where the player is looking.                     |
+| [[turnRight]]                 | Turns the orb right by the given amount.                               |
+| [[turnUp]]                    | Turns the orb up by the given amount.                                  |
+| [[unlockRelativeTo]]          | Frees the orb from being locked relative to an object.                 |
+| [[unlockToPlayerRotation]]    | Frees the orb from the player's viewpoint.                             |
+| [[UpdateNetworking]]          | ???                                                                    |
+| [[UpdateOrb]]                 | ???                                                                    |
 
 
 ### OrbSpawner ###
