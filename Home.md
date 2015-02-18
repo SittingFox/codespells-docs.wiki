@@ -1,4 +1,4 @@
-![On Create block](images/Banner.png)
+![CodeSpells Docs](https://github.com/SittingFox/codespells-docs/wiki/images/Banner.png)
 
 This is the home page for wiki.
 
