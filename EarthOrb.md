@@ -53,17 +53,38 @@ Inherited Members
 
 | Functions                       |                                                         |
 | ------------------------------- | ------------------------------------------------------- |
+| [[CheckOwnerShooter]]    | Create an attachment with the orb and another object.   |
+| [[ClosestPointOnLine]]    | Create an attachment with the orb and another object.   |
 | [[DepleteMana]]    | Break any attachments the orb has with an object.       |
+| [[destroySelf]]    | Create an attachment with the orb and another object.   |
 | [[disableOrbit]]    | Create an attachment with the orb and another object.   |
 | [[distanceToOwner]]                   | Controls lowering sand beneath the orb.                 |
 | [[distanceToPlayer]]    | Create an attachment with the orb and another object.   |
+| [[flattenRotationHorizontal]]    | Create an attachment with the orb and another object.   |
+| [[flattenRotationVertical]]    | Create an attachment with the orb and another object.   |
+| [[freezeCells]]    | Create an attachment with the orb and another object.   |
+| [[heatCells]]    | Create an attachment with the orb and another object.   |
 | [[lockToPlayerRotation]]                    | Controls raising sand beneath the orb.                  |
+| [[lockRelativeTo]]    | Create an attachment with the orb and another object.   |
+| [[makeChildOfPlayerLookOrb]]    | Create an attachment with the orb and another object.   |
+| [[OnDestroy]]    | Create an attachment with the orb and another object.   |
 | [[orbitOwner]]    | Create an attachment with the orb and another object.   |
 | [[orbitPlayer]]    | Create an attachment with the orb and another object.   |
+| [[playerLookPoint]]    | Create an attachment with the orb and another object.   |
 | [[pointAtOwner]]    | Whether or not to lower sand beneath the orb.   |
 | [[pointAtPlayer]]    | Whether or not to lower sand beneath the orb.   |
 | [[pointAwayFromOwner]]    | Create an attachment with the orb and another object.   |
+| [[pointAwayFromPlayer]]    | Create an attachment with the orb and another object.   |
+| [[setVelocity]]    | Create an attachment with the orb and another object.   |
+| [[StartOrb]]    | Create an attachment with the orb and another object.   |
+| [[turnDown]]    | Create an attachment with the orb and another object.   |
+| [[turnLeft]]    | Create an attachment with the orb and another object.   |
+| [[turnToPlayerLookPoint]]    | Create an attachment with the orb and another object.   |
+| [[turnRight]]    | Create an attachment with the orb and another object.   |
+| [[turnUp]]    | Create an attachment with the orb and another object.   |
+| [[unlockRelativeTo]]    | Create an attachment with the orb and another object.   |
 | [[unlockToPlayerRotation]]    | Whether or not to lower sand beneath the orb.   |
+| [[UpdateNetworking]]    | Create an attachment with the orb and another object.   |
 
 
 ### OrbSpawner ###
