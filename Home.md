@@ -1,4 +1,4 @@
-![CodeSpells Wiki](images/Banner.png)
+![](images/Banner.png)
 
 This is the home page for wiki.
 
