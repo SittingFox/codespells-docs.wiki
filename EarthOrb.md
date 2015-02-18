@@ -51,7 +51,7 @@ Inherited Members
 | [[shouldDestroy]]           | Boolean        | Should the orb be destroyed?                   |
 
 
-| Functions                                                                                              |
+| Functions                     |                                                                        |
 | ----------------------------- | ---------------------------------------------------------------------- |
 | [[CheckOwnerShooter]]         | ???                                                                    |
 | [[ClosestPointOnLine]]        | Given a point, returns closest point on line between two other points. |
