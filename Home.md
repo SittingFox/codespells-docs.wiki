@@ -1,4 +1,4 @@
-![On Create block](images/OnCreate.png)
+![On Create block](images/Banner.png)
 
 This is the home page for wiki.
 
