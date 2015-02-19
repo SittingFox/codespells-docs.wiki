@@ -131,7 +131,7 @@ orb.transform.rotation = Random.rotation;
 orb.transform.rotation = Quaternion.LookRotation(Vector3.up, orb.transform.up);
 ```
 
-![Set Orb block, down](images/SetOrbRotation02.png)
+![Set Orb block, down](images/SetOrbRotation03.png)
 
 ```Javascript
 orb.transform.rotation = Quaternion.LookRotation(-Vector3.up, orb.transform.up);
