@@ -47,26 +47,106 @@ orb.orbitPlayer( distance, time );
 Orbit Creator
 -------------
 
+![Orbit Creator block](images/OrbitCreator01.png)
+
+![Orbit Creator block, filled in](images/OrbitCreator02.png)
+
+```Javascript
+orb.orbitCreator( distance, time );
+```
+
 
 Break Orbit
 -----------
+
+![Break Orbit block](images/BreakOrbit.png)
+
+```Javascript
+orb.disableOrbit();
+```
 
 
 Lock Orb to Player Rotation
 ---------------------------
 
+![Lock Orb to Player Rotation block](images/LockOrbToPlayerRotation.png)
+
+```Javascript
+orb.lockToPlayerRotation();
+```
+
 
 Unlock Orb to Player Rotation
 -----------------------------
+
+![Unlock Orb to Player Rotation block](images/UnlockOrbToPlayerRotation.png)
+
+```Javascript
+orb.unlockToPlayerRotation();
+```
 
 
 Turn Orb
 --------
 
+![Turn Orb block, left](images/TurnOrb01.png)
+
+```Javascript
+orb.turnLeft( 90 );
+```
+
+![Turn Orb block, up](images/TurnOrb02.png)
+
+```Javascript
+orb.turnUp( 90 );
+```
+
+![Turn Orb block, right](images/TurnOrb03.png)
+
+```Javascript
+orb.turnRight( 90 );
+```
+
+![Turn Orb block, down](images/TurnOrb04.png)
+
+```Javascript
+orb.turnDown( 90 );
+```
+
 
 Set Orb Rotation
 ----------------
 
+![Set Orb block, random](images/SetOrbRotation01.png)
+
+```Javascript
+orb.transform.rotation = Random.rotation;
+```
+
+![Set Orb block, up](images/SetOrbRotation02.png)
+
+```Javascript
+orb.transform.rotation = Quaternion.LookRotation(Vector3.up, orb.transform.up);
+```
+
+![Set Orb block, down](images/SetOrbRotation02.png)
+
+```Javascript
+orb.transform.rotation = Quaternion.LookRotation(-Vector3.up, orb.transform.up);
+```
+
 
 Look At
 -------
+
+![Look At block, player](images/LookAt01.png)
+
+```Javascript
+orb.pointAtPlayer();
+```
+
+![Look At block, creator](images/LookAt02.png)
+
+```Javascript
+orb.pointAtOwner();
+```
