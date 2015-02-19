@@ -69,17 +69,19 @@ orb.disableOrbit();
 Lock Orb to Player Rotation
 ---------------------------
 
-![Lock Orb to Player Rotation block](images/LockOrbToPlayerRotation.png)
+![Lock Orb to Player Rotation block](images/LockOrbToPlayerRotation01.png)
+
+![Lock Orb to Player Rotation block](images/LockOrbToPlayerRotation02.png)
 
 ```Javascript
-orb.lockToPlayerRotation();
+orb.lockToPlayerRotation( distance );
 ```
 
 
-Unlock Orb to Player Rotation
+Unlock Orb from Player Rotation
 -----------------------------
 
-![Unlock Orb to Player Rotation block](images/UnlockOrbToPlayerRotation.png)
+![Unlock Orb from Player Rotation block](images/UnlockOrbFromPlayerRotation.png)
 
 ```Javascript
 orb.unlockToPlayerRotation();
