@@ -35,9 +35,9 @@ orb.setVelocity( 50 );
 Orbit Player
 ------------
 
-![Orbit Player block](images/SetOrbSpeed04.png)
+![Orbit Player block](images/OrbitPlayer01.png)
 
-![Orbit Player block, filled in](images/SetOrbSpeed04.png)
+![Orbit Player block, filled in](images/OrbitPlayer02.png)
 
 ```Javascript
 orb.orbitPlayer( distance, time );
