@@ -137,8 +137,8 @@ Blocks that are used for if conditions and boolean values are of this type.
 | [If, Else]                      | Conditional block with if and else.             |
 | [If, Else If, Else]             | Conditional block with if, else if, and else.   |
 
-
-| Boolean                         |                                                 |
+### Boolean ###
+|                                 |                                                 |
 | ------------------------------- | ----------------------------------------------- |
 | [Comparator]                    | Compares two values.                            |
 | [And/Or]                        | Checks multiple conditions.                     |
@@ -153,6 +153,14 @@ Loops
 *Main page: [[Loops Blocks]]*
 
 These blocks allow for creating loops of repeating code.
+
+|                                 |                                                     |
+| ------------------------------- | --------------------------------------------------- |
+| [Repeat Number of Times]        | Repeat code as many times given.                    |
+| [Repeat While/Until]            | Repeat code if the given variable is true or false. |
+
+[Repeat Number of Times]: Loops-Blocks#repeat-number-of-times
+[Repeat While/Until]: Loops-Blocks#repeat-number-of-times
 
 
 Math
