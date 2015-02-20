@@ -147,6 +147,7 @@ Blocks that are used for if conditions and boolean values are of this type.
 | [Null]                          | The value that means 'nothing'.                 |
 | [Inline If]                     | Conditional block for a simple if and else.     |
 
+
 Loops
 -----
 
@@ -177,6 +178,14 @@ Debug
 *Main page: [[Debug Blocks]]*
 
 These blocks allow for writing Javascript code into your spells by hand.
+
+|                                 |                                                     |
+| ------------------------------- | --------------------------------------------------- |
+| [Eval]                          | Allows you to use code written by hand.             |
+| [String]                        | For using letters and words.                        |
+
+[Eval]: Debug-Blocks#eval
+[String]: Debug-Blocks#string
 
 
 Variables
