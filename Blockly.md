@@ -117,6 +117,12 @@ Certain interactions between orbs can be done with these blocks, allowing commun
 | [On Message Received]           | What to do when the orb receives a message.     |
 | [Received message]              | The message from the other orb.                 |
 
+[Broadcast Message 20m]: Communication Blocks#broadcast-message-20m
+[Broadcast Message 75m]: Communication Blocks#broadcast-message-75m
+[Broadcast Message 150m]: Communication Blocks#broadcast-message-150m
+[On Message Received]: Communication Blocks#on-message-received
+[Received message]: Communication Blocks#received-message
+
 
 Logic
 -----
