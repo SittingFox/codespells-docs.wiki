@@ -27,6 +27,7 @@ These blocks manage the flow of control in a spell.
 [Repeat Function]: Control-Blocks#repeat-function
 [Destroy Orb]: Control-Blocks#destroy-orb
 
+
 Orb Movement
 ------------
 
@@ -41,10 +42,20 @@ Movement of the orb is controlled here, from the orb's speed to whether or not t
 | [Orbit Creator]                 | Make the orb circle around the spell caster     |
 | [Break Orbit]                   | Make the orb stop circling around something.    |
 | [Lock Orb to Player Rotation]   | Makes the orb stay in the player's viewpoint.   |
-| [Unlock Orb to Player Rotation] | Frees the orb from the player's viewpoint.      |
+| [Unlock Orb from Player Rotation] | Frees the orb from the player's viewpoint.      |
 | [Turn Orb]                      | Turns the orb by the given amount.              |
 | [Set Orb Rotation]              | Make the orb face a certain direction.          |
 | [Look At]                       | Make the orb face the player or spell create.   |
+
+[Set Orb Speed]: Orb-Movement-Blocks#set-orb-speed
+[Orbit Player]: Orb-Movement-Blocks#orbit-player
+[Orbit Creator]: Orb-Movement-Blocks#orbit-creator
+[Break Orbit]: Orb-Movement-Blocks#break-orbit
+[Lock Orb to Player Rotation]: Orb-Movement-Blocks#lock-orb-to-player-rotation
+[Unlock Orb from Player Rotation]: Orb-Movement-Blocks#unlock-orb-from-player-rotation
+[Turn Orb]: Orb-Movement-Blocks#turn-orb
+[Set Orb Rotation]: Orb-Movement-Blocks#set-orb-rotation
+[Look At]: Orb-Movement-Blocks#look-at
 
 
 Orb Properties
@@ -60,6 +71,11 @@ The blocks here mostly fetch data on the orb.
 | [Orb Distance to Player]        | How far the orb is from the player.             |
 | [Remaining Mana]                | How much mana the orb has left.                 |
 | [Set Orb Color]                 | Change the color of the orb.                    |
+
+[Lifetime]: Orb-Properties-Blocks#lifetime
+[Orb Distance to Player]: Orb-Properties-Blocks#orb-distance-to-player
+[Remaining Mana]: Orb-Properties-Blocks#remaining-mana
+[Set Orb Color]: Orb-Properties-Blocks#set-orb-color
 
 
 Orb Powers
@@ -79,8 +95,11 @@ These blocks deal with the orb colliding with other objects.
 
 |                                 |                                                 |
 | ------------------------------- | ----------------------------------------------- |
-| [OnHit]                         | What happens when the orb hits something.       |
-| [Is Hit Object Moveable?]       | Can the object hit by the orb move?             |
+| [On Hit]                         | What happens when the orb hits something.       |
+| [Is Hit Object Moveable]       | Can the object hit by the orb move?             |
+
+[On Hit]: OnHit-Blocks#on-hit
+[Is Hit Object Moveable]: OnHit-Blocks#is-hit-object-moveable
 
 
 Communication
