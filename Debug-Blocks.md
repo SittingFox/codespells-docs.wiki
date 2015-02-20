@@ -12,7 +12,7 @@ Eval
 ![Eval block, with String](images/Eval02.png)
 
 ```Javascript
-eval('string');
+eval('');
 ```
 
 
