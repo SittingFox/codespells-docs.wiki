@@ -195,6 +195,14 @@ Variables
 
 The blocks here are for creating and using variables within a spell.
 
+|                                 |                                                     |
+| ------------------------------- | --------------------------------------------------- |
+| [Set Variable]                  | Setup a variable.                                   |
+| [Variable]                      | Make use of a variable.                             |
+
+[Set Variable]: Variables-Blocks#set-variable
+[Variable]: Variables-Blocks#variable
+
 
 Functions
 ---------
