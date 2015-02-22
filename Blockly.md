@@ -113,7 +113,7 @@ Certain interactions between orbs can be done with these blocks, allowing commun
 | ------------------------------- | ----------------------------------------------- |
 | [Broadcast Message 20m]         | Send a short-range message to another orb.      |
 | [Broadcast Message 75m]         | Send a mid-range message to another orb.        |
-| [Broadcast Message 20m]         | Send a long-range message to another orb.       |
+| [Broadcast Message 150m]        | Send a long-range message to another orb.       |
 | [On Message Received]           | What to do when the orb receives a message.     |
 | [Received message]              | The message from the other orb.                 |
 
