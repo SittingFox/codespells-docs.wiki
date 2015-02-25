@@ -131,11 +131,16 @@ Logic
 
 Blocks that are used for if conditions and boolean values are of this type.
 
-| If                              |                                                 |
+### If ###
+|                                 |                                                 |
 | ------------------------------- | ----------------------------------------------- |
 | [If]                            | If conditional block.                           |
 | [If, Else]                      | Conditional block with if and else.             |
 | [If, Else If, Else]             | Conditional block with if, else if, and else.   |
+
+[If]: Logic-Blocks#if
+[If, Else]: Logic-Blocks#if-else
+[If, Else If, Else]: Logic-Blocks#if-else-if-else
 
 ### Boolean ###
 |                                 |                                                 |
@@ -146,6 +151,13 @@ Blocks that are used for if conditions and boolean values are of this type.
 | [True/False]                    | For the values true or false.                   |
 | [Null]                          | The value that means 'nothing'.                 |
 | [Inline If]                     | Conditional block for a simple if and else.     |
+
+[Comparator]: Logic-Blocks#comparator
+[And/Or]: Logic-Blocks#andor
+[Not]: Logic-Blocks#not
+[True/False]: Logic-Blocks#truefalse
+[Null]: Logic-Blocks#null
+[Inline If]: Logic-Blocks#inline-if
 
 
 Loops
