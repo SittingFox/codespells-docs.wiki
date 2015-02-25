@@ -85,6 +85,21 @@ Orb Powers
 
 Elemental orb power blocks are located here.
 
+### Earth Orb ###
+|                                 |                                                      |
+| ------------------------------- | ---------------------------------------------------- |
+| [Lower Sand]                    | Lower the sand below the orb.                        |
+| [Lift Sand]                     | Lift the sand below the orb.                         |
+| [Elastic Connection]            | Grab another object with an orb.                     |
+| [Break Elastic Connection]      | Makes the orb let go of an object attached to it.    |
+| [Cast Orb with Spell]           | Cast another spell during the spell.                 |
+
+[Lower Sand]: Orb-Powers-Blocks#lower-sand
+[Lift Sand]: Orb-Powers-Blocks#lift-sand
+[Elastic Connection]: Orb-Powers-Blocks#elastic-connection
+[Break Elastic Connection]: Orb-Powers-Blocks#break-elastic-connection
+[Cast Orb with Spell]: Orb-Powers-Blocks#cast-orb-with-spell
+
 
 OnHit
 -----
