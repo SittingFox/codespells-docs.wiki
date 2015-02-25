@@ -221,4 +221,19 @@ Functions
 
 *Main page: [[Functions Blocks]]*
 
-With these blocks, you can create separate functions.
+With these blocks, you can create functions and use them.
+
+
+|                                 |                                                      |
+| ------------------------------- | ---------------------------------------------------- |
+| [Function]                      | Setup a function.                                    |
+| [Returning Function]            | Setup a function that returns a value.               |
+| [Early Return]                  | End the function early and return a value.           |
+| [Function Call]                 | Call a function.                                     |
+| [Returning Function Call]       | Call a returning function and use what it gives you. |
+
+[Function]: Functions-Blocks#function
+[Returning Function]: Functions-Blocks#returning-function
+[Early Return]: Functions-Blocks#early-return
+[Function Call]: Functions-Blocks#function-call
+[Returning Function Call]: Functions-Blocks#returning-function-call
