@@ -1,7 +1,7 @@
 Functions Blocks
 ================
 
-With these blocks, you can create separate functions.
+With these blocks, you can create functions and use them.
 
 
 Function
