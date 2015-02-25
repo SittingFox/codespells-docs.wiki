@@ -135,7 +135,7 @@ isTrue || number == 0
 
 ![Not block](images/Not01.png)
 
-![Not block](images/Not02.png)
+![Not block, attached to variable](images/Not02.png)
 
 ```Javascript
 !isTrue
