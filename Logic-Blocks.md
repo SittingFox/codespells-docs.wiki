@@ -11,15 +11,21 @@ If Blocks
 
 ![If block](images/If01.png)
 
+![If block, filled](images/If02.png)
+
 
 ### If, Else ###
 
 ![If, Else block](images/IfElse01.png)
 
+![If, Else block](images/IfElse02.png)
+
 
 ### If, Else If, Else ###
 
 ![If, Else If, Else block](images/IfElseIfElse01.png)
+
+![If, Else If, Else block](images/IfElseIfElse02.png)
 
 
 Boolean
@@ -27,29 +33,29 @@ Boolean
 
 ### Comparator ###
 
-![Comparator block, equal to](images/.png)
+![Comparator block, equal to](images/Comparator01.png)
 
-![Comparator block filled in, equal to](images/.png)
+![Comparator block filled in, equal to](images/Comparator01var.png)
 
-![Comparator block, not equal to](images/.png)
+![Comparator block, not equal to](images/Comparator02.png)
 
-![Comparator block filled in, not equal to](images/.png)
+![Comparator block filled in, not equal to](images/Comparator02var.png)
 
-![Comparator block, less than](images/.png)
+![Comparator block, less than](images/Comparator03.png)
 
-![Comparator block filled in, less than](images/.png)
+![Comparator block filled in, less than](images/Comparator03var.png)
 
-![Comparator block, less than or equal to](images/.png)
+![Comparator block, less than or equal to](images/Comparator04.png)
 
-![Comparator block filled in, less than or equal to](images/.png)
+![Comparator block filled in, less than or equal to](images/Comparator04var.png)
 
-![Comparator block, greater than](images/.png)
+![Comparator block, greater than](images/Comparator05.png)
 
-![Comparator block filled in, greater than](images/.png)
+![Comparator block filled in, greater than](images/Comparator05var.png)
 
-![Comparator block, greater than or equal to](images/.png)
+![Comparator block, greater than or equal to](images/Comparator06.png)
 
-![Comparator block filled in, greater than or equal to](images/.png)
+![Comparator block filled in, greater than or equal to](images/Comparator06var.png)
 
 
 ### And/Or ###
